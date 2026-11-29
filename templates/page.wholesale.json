@@ -703,7 +703,7 @@
                 "image": {
                   "type": "image",
                   "settings": {
-                    "image": "shopify://shop_images/wholesale-tech-2.jpg",
+                    "image": "shopify://shop_images/Gemini_Generated_Image_i8l6o0i8l6o0i8l6.jpg",
                     "link": "",
                     "image_ratio": "square",
                     "width": "custom",
@@ -728,7 +728,7 @@
                 "title": {
                   "type": "text",
                   "settings": {
-                    "text": "<h3>Extreme sizes & wide fit last</h3>",
+                    "text": "<h3>Extreme & half sizes</h3>",
                     "width": "100%",
                     "max_width": "none",
                     "alignment": "center",
@@ -761,7 +761,7 @@
                 "text": {
                   "type": "text",
                   "settings": {
-                    "text": "<p>Half and extreme sizes available. Up to 4E width to accommodate Asian feet</p>",
+                    "text": "<p>Wide range and half sizing for accurate fitting. Up to 4E width to accommodate Asian feet</p>",
                     "width": "100%",
                     "max_width": "none",
                     "alignment": "center",
@@ -853,7 +853,7 @@
                 "image": {
                   "type": "image",
                   "settings": {
-                    "image": "shopify://shop_images/wholesale-tech-3.jpg",
+                    "image": "shopify://shop_images/Gemini_Generated_Image_yatcayatcayatcay.jpg",
                     "link": "",
                     "image_ratio": "square",
                     "width": "custom",
@@ -878,7 +878,7 @@
                 "title": {
                   "type": "text",
                   "settings": {
-                    "text": "<h3>Lightweight & slip-resistant</h3>",
+                    "text": "<h3>Comfort first design</h3>",
                     "width": "100%",
                     "max_width": "none",
                     "alignment": "center",
@@ -911,7 +911,7 @@
                 "text": {
                   "type": "text",
                   "settings": {
-                    "text": "<p>Cushioned and lightweight outsole to support all day comfort</p>",
+                    "text": "<p>Cushioned, lightweight and slip resistant outsole to support all day comfort</p>",
                     "width": "100%",
                     "max_width": "none",
                     "alignment": "center",
@@ -1179,7 +1179,7 @@
       "settings": {
         "anchor_id": "quotation",
         "eyebrow": "REQUEST A QUOTATION",
-        "heading": "Corporate Footwear Order",
+        "heading": "Corporate Footwear Requirements",
         "organisation_label": "Organisation",
         "organisation_placeholder": "e.g. ABC Company",
         "organisation_required": false,
