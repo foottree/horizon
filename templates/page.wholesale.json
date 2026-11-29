@@ -1187,7 +1187,7 @@
         "message_placeholder": "Do you have any uniform specification?",
         "submit_label": "Send request",
         "success_message": "Thank you. We have your request and will reply within one working day.",
-        "contact_heading": "Rather just talk to our team?",
+        "contact_heading": "Reach out to us",
         "enquiry_tag": "Wholesale quotation",
         "padding-block-start": 80,
         "padding-block-end": 80,
@@ -1360,7 +1360,7 @@
                       "type": "_accordion-row-dynamic",
                       "settings": {
                         "heading": "Is there a minimum order?",
-                        "content": "<p>No minimum on a first order. On-site fitting days and account pricing start to make sense from about [XX] pairs — tell us your headcount and we will say plainly whether a programme is worth it for you.</p>",
+                        "content": "<p>Minimum order of 20 pairs for free delivery. Alternatively, you may reach out to us to unlock corporate discounts for your staff to buy shoes from our retail outlets. Corporate partners enjoy 30% OFF all Foot Tree work range.</p>",
                         "open_by_default": false,
                         "icon": "none",
                         "width": 20
@@ -1371,7 +1371,7 @@
                       "type": "_accordion-row-dynamic",
                       "settings": {
                         "heading": "How long does delivery take?",
-                        "content": "<p>Stock styles: [X] working days. A size run already held on your account: next working day. A specification build or a special colour: [X] weeks. All confirmed on the quotation.</p>",
+                        "content": "<p>Usually 2-3 business days if sizes and styles are in stock. For urgent orders, next day deliveries can be arranged depending on availability. For large orders, lead time of 2-3 weeks is expected. All confirmed after confirmation is made.</p>",
                         "open_by_default": false,
                         "icon": "none",
                         "width": 20
@@ -1382,7 +1382,7 @@
                       "type": "_accordion-row-dynamic",
                       "settings": {
                         "heading": "Can staff order for themselves?",
-                        "content": "<p>Yes. Once your account is open, staff log in and order at your contract price, delivered to home or to site. You keep visibility of what has been ordered against the programme.</p>",
+                        "content": "<p>Yes. For staff to enjoy corporate partner privileges (30% OFF work range), they can sign up for a corporate membership at our retail store.</p>",
                         "open_by_default": false,
                         "icon": "none",
                         "width": 20
@@ -1477,7 +1477,7 @@
                       "type": "_accordion-row-dynamic",
                       "settings": {
                         "heading": "What if someone is in the wrong size afterwards?",
-                        "content": "<p>Free exchange within 14 days, unworn and boxed — the same guarantee as retail. A fitting day removes most of this before it happens.</p>",
+                        "content": "<p>Free exchange is allowed within 30 days of collection, at Foot Tree HQ.&nbsp;</p>",
                         "open_by_default": false,
                         "icon": "none",
                         "width": 20
@@ -1488,7 +1488,7 @@
                       "type": "_accordion-row-dynamic",
                       "settings": {
                         "heading": "Do individual staff get a discount?",
-                        "content": "<p>[TO CONFIRM — the healthcare and service discount and its percentage still need signing off before this can go live.]</p>",
+                        "content": "<p>Yes. Individual staff can enjoy Foot Tree's corporate partner privileges (30% OFF work range) once they sign up for a corporate membership at our retail store.</p>",
                         "open_by_default": false,
                         "icon": "none",
                         "width": 20
