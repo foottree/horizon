@@ -162,7 +162,7 @@
             "reach_text": {
               "type": "text",
               "settings": {
-                "text": "<p><strong>Visit our Flagship Outlet</strong><br/>City Square Mall<br/>180 Kitchener Rd, #03-15 Singapore 208539</p>",
+                "text": "<p><a href=\"https://share.google/daoYgaskcccmKyp75\" title=\"https://share.google/daoYgaskcccmKyp75\"><strong>Flagship Outlet</strong><br/>City Square Mall<br/>180 Kitchener Rd, #03-15 Singapore 208539</a></p>",
                 "width": "100%",
                 "max_width": "none",
                 "alignment": "left",
@@ -195,7 +195,7 @@
             "text_rMJCAc": {
               "type": "text",
               "settings": {
-                "text": "<p><strong>Foot Tree HQ</strong><br/>1014 Geylang East Ave 3, #07-232, Singapore 389729</p>",
+                "text": "<p><a href=\"https://share.google/BxtDIM1P66vu7Ocn7\" title=\"https://share.google/BxtDIM1P66vu7Ocn7\"><strong>Foot Tree HQ</strong><br/>1014 Geylang East Ave 3, #07-232, Singapore 389729</a></p>",
                 "width": "100%",
                 "max_width": "none",
                 "alignment": "left",
@@ -249,7 +249,7 @@
                 "letter_spacing": "normal",
                 "case": "none",
                 "wrap": "pretty",
-                "color": "var(--color-foreground)",
+                "color": "var(--color-primary-button-background)",
                 "link": "",
                 "open_in_new_tab": false,
                 "content_direction": "row",
