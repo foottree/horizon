@@ -1029,7 +1029,7 @@
         "eyebrow": "SHOE TECHNOLOGY",
         "heading": "Trusted by professionals since 1974",
         "text": "Every Foot Tree shoe is designed for all day comfort and safety — so your team stays sharp and focused, right through to the end of the day.",
-        "button_label": "Request a quotation",
+        "button_label": "Speak to us about your needs",
         "button_link": "#quotation",
         "features_heading": ""
       }
@@ -1149,11 +1149,18 @@
     "quote": {
       "type": "wholesale-quote",
       "blocks": {
+        "contact_pNaQLU": {
+          "type": "contact",
+          "settings": {
+            "label": "PEAPES FOOTWEAR PTE LTD",
+            "value": "<p>Address: 1014 Geylang East Ave 3, #07-232, Singapore 389729<br/>Hours: Mon - Fri (9am-6pm)</p>"
+          }
+        },
         "contact_1": {
           "type": "contact",
           "settings": {
-            "label": "Contact:",
-            "value": "<p><a href=\"tel:+6567447824\">+65 6744 7824</a> Mon - Fri<br>(9am-6pm)</p>"
+            "label": "CONTACT",
+            "value": "<p><a href=\"tel:+6567447824\">+65 6744 7824</a>&nbsp;<br/></p>"
           }
         },
         "contact_2": {
@@ -1165,13 +1172,14 @@
         }
       },
       "block_order": [
+        "contact_pNaQLU",
         "contact_1",
         "contact_2"
       ],
       "settings": {
         "anchor_id": "quotation",
         "eyebrow": "REQUEST A QUOTATION",
-        "heading": "Tell us your needs",
+        "heading": "Corporate Footwear Order",
         "organisation_label": "Organisation",
         "organisation_placeholder": "e.g. ABC Company",
         "organisation_required": false,
