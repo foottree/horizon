@@ -657,18 +657,7 @@
               "type": "_accordion-row-dynamic",
               "settings": {
                 "heading": "Can I exchange for a different size?",
-                "content": "<p>Yes, wherever we can. Getting the fit right matters to us, so please email or call our store hotline and we will check that the size you need is in stock before you come down to the store.</p>",
-                "open_by_default": false,
-                "icon": "none",
-                "width": 20
-              },
-              "blocks": {}
-            },
-            "row_4": {
-              "type": "_accordion-row-dynamic",
-              "settings": {
-                "heading": "When will I receive my refund?",
-                "content": "<p>Once we have received and checked your return, we will refund your original payment method and email you to confirm. Refunds usually take [X working days] to complete, although your bank may take a little longer to show it.</p>",
+                "content": "<p>Yes, wherever we can. Getting the fit right matters to us, so please email or call our store hotline +65 <a href=\"https://www.google.com/search?q=foot+tree+city+square&oq=foot+tree+city&gs_lcrp=EgZjaHJvbWUqCggAEAAY4wIYgAQyCggAEAAY4wIYgAQyDQgBEC4YrwEYxwEYgAQyBggCEEUYOTIHCAMQABiABDIHCAQQABiABDIICAUQABgWGB4yCAgGEAAYFhgeMg0IBxAAGIYDGIAEGIoFMg0ICBAAGIYDGIAEGIoFMg0ICRAAGIYDGIAEGIoF0gEIMjc1MGowajeoAgCwAgA&sourceid=chrome&source=chrome.ob&ie=UTF-8#\">8074 0350 </a>and we will check that the size you need is in stock before you come down to the store.</p>",
                 "open_by_default": false,
                 "icon": "none",
                 "width": 20
@@ -691,7 +680,6 @@
             "row_1",
             "row_2",
             "row_3",
-            "row_4",
             "row_5"
           ]
         }
@@ -798,17 +786,6 @@
             "padding-inline-end": 0
           },
           "blocks": {
-            "row_1": {
-              "type": "_accordion-row-dynamic",
-              "settings": {
-                "heading": "What payment methods do you accept?",
-                "content": "<p>The payment methods we accept are shown at checkout, so you can choose the one that suits you before you pay.</p>",
-                "open_by_default": false,
-                "icon": "none",
-                "width": 20
-              },
-              "blocks": {}
-            },
             "row_2": {
               "type": "_accordion-row-dynamic",
               "settings": {
@@ -855,7 +832,6 @@
             }
           },
           "block_order": [
-            "row_1",
             "row_2",
             "row_3",
             "row_4",
