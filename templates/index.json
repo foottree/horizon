@@ -16,8 +16,8 @@
           "type": "_slide",
           "settings": {
             "media_type_1": "image",
-            "image_1": "shopify://shop_images/hero-promo-november-desktop.jpg",
-            "image_1_mobile": "shopify://shop_images/hero-promo-november-mobile.jpg",
+            "image_1": "shopify://shop_images/Mobile_Web_-_Promo_November_Web.jpg",
+            "image_1_mobile": "shopify://shop_images/Mobile_Web_-_Promo_November_Mobile.jpg",
             "link": "shopify://collections/all",
             "open_in_new_tab": false,
             "content_direction": "column",
