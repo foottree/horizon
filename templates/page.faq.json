@@ -635,7 +635,7 @@
               "type": "_accordion-row-dynamic",
               "settings": {
                 "heading": "What is your returns policy?",
-                "content": "<p>We want you to be happy with your shoes. If they are not right, you can return them within [X days] of delivery, provided they are [return conditions, for example unworn and in the original box].</p>",
+                "content": "<p>We do not accept returns for all purchases, unless product is faulty or defective. You may however exchange the product or size in store.</p>",
                 "open_by_default": false,
                 "icon": "none",
                 "width": 20
@@ -657,7 +657,7 @@
               "type": "_accordion-row-dynamic",
               "settings": {
                 "heading": "Can I exchange for a different size?",
-                "content": "<p>Yes, wherever we can. Getting the fit right matters to us, so please email us first and we will check that the size you need is in stock before you send anything back.</p>",
+                "content": "<p>Yes, wherever we can. Getting the fit right matters to us, so please email or call our store hotline and we will check that the size you need is in stock before you come down to the store.</p>",
                 "open_by_default": false,
                 "icon": "none",
                 "width": 20
@@ -701,173 +701,6 @@
         "accordion"
       ],
       "name": "Returns & exchanges",
-      "settings": {
-        "content_direction": "column",
-        "vertical_on_mobile": true,
-        "reverse_on_mobile": false,
-        "horizontal_alignment": "flex-start",
-        "vertical_alignment": "center",
-        "align_baseline": false,
-        "horizontal_alignment_flex_direction_column": "flex-start",
-        "vertical_alignment_flex_direction_column": "flex-start",
-        "gap": 24,
-        "enable_mobile_gap": false,
-        "mobile_gap": 12,
-        "section_width": "narrow",
-        "full_width_on_mobile": false,
-        "section_height": "",
-        "section_height_custom": 50,
-        "background_media": "none",
-        "background_color": "",
-        "video_position": "cover",
-        "background_image_position": "cover",
-        "toggle_overlay": false,
-        "overlay_color": "#00000026",
-        "overlay_style": "solid",
-        "gradient_direction": "to top",
-        "border": "none",
-        "border_width": 1,
-        "border_opacity": 100,
-        "border_color": "",
-        "border_radius": 0,
-        "padding-block-start": 40,
-        "padding-block-end": 0,
-        "custom_mobile_padding": true,
-        "mobile-padding-block-start": 90,
-        "mobile-padding-block-end": 0,
-        "mobile-padding-inline-start": 0,
-        "mobile-padding-inline-end": 0,
-        "css_class": "",
-        "add_section_id": false,
-        "section_id": ""
-      }
-    },
-    "faq_care": {
-      "type": "section",
-      "blocks": {
-        "heading": {
-          "type": "text",
-          "settings": {
-            "text": "<h2>Product care</h2>",
-            "width": "100%",
-            "max_width": "normal",
-            "alignment": "left",
-            "type_preset": "h2",
-            "font": "var(--font-body--family)",
-            "font_size": "",
-            "enable_mobile_size": false,
-            "mobile_font_size": "1rem",
-            "line_height": "normal",
-            "letter_spacing": "normal",
-            "case": "none",
-            "wrap": "pretty",
-            "text_color": "",
-            "background": false,
-            "background_color": "#00000026",
-            "corner_radius": 0,
-            "padding-block-start": 0,
-            "padding-block-end": 0,
-            "padding-inline-start": 0,
-            "padding-inline-end": 0,
-            "custom_mobile_padding": false,
-            "mobile-padding-block-start": 0,
-            "mobile-padding-block-end": 0,
-            "mobile-padding-inline-start": 0,
-            "mobile-padding-inline-end": 0,
-            "custom_class": ""
-          },
-          "blocks": {}
-        },
-        "accordion": {
-          "type": "accordion",
-          "settings": {
-            "icon": "plus",
-            "dividers": true,
-            "divider_color": "{{ settings.color_palette.color3 }}",
-            "type_preset": "h5",
-            "background_color": "",
-            "text_color": "",
-            "border": "none",
-            "border_width": 1,
-            "border_opacity": 100,
-            "border_color": "",
-            "border_radius": 0,
-            "padding-block-start": 0,
-            "padding-block-end": 0,
-            "padding-inline-start": 0,
-            "padding-inline-end": 0
-          },
-          "blocks": {
-            "row_1": {
-              "type": "_accordion-row-dynamic",
-              "settings": {
-                "heading": "How do I clean my shoes?",
-                "content": "<p>Wipe them with a soft, slightly damp cloth to remove dirt and dust, then leave them to dry naturally. Keep them out of direct sunlight and away from extreme moisture.</p>",
-                "open_by_default": false,
-                "icon": "none",
-                "width": 20
-              },
-              "blocks": {}
-            },
-            "row_2": {
-              "type": "_accordion-row-dynamic",
-              "settings": {
-                "heading": "How do I look after leather styles?",
-                "content": "<p>Wipe away dust with a soft cloth and condition the leather occasionally to keep it supple and maintain its finish. Avoid leaving leather shoes in direct sunlight.</p>",
-                "open_by_default": false,
-                "icon": "none",
-                "width": 20
-              },
-              "blocks": {}
-            },
-            "row_3": {
-              "type": "_accordion-row-dynamic",
-              "settings": {
-                "heading": "Can I put my shoes in the washing machine?",
-                "content": "<p>We would not recommend it. Machine washing and tumble drying can damage the materials and flatten the memory-foam insoles, so cleaning by hand is the safer choice.</p>",
-                "open_by_default": false,
-                "icon": "none",
-                "width": 20
-              },
-              "blocks": {}
-            },
-            "row_4": {
-              "type": "_accordion-row-dynamic",
-              "settings": {
-                "heading": "What should I do if my shoes get wet?",
-                "content": "<p>Take out the removable insoles, blot away surface water with a soft cloth and let everything dry naturally at room temperature. Keep them away from radiators, hairdryers and direct sun, as strong heat can damage the shoe.</p>",
-                "open_by_default": false,
-                "icon": "none",
-                "width": 20
-              },
-              "blocks": {}
-            },
-            "row_5": {
-              "type": "_accordion-row-dynamic",
-              "settings": {
-                "heading": "Can I take out and clean the insoles?",
-                "content": "<p>Yes, the memory-foam insoles are removable. Air them out regularly and wipe them gently with a damp cloth, but do not soak or machine wash them.</p>",
-                "open_by_default": false,
-                "icon": "none",
-                "width": 20
-              },
-              "blocks": {}
-            }
-          },
-          "block_order": [
-            "row_1",
-            "row_2",
-            "row_3",
-            "row_4",
-            "row_5"
-          ]
-        }
-      },
-      "block_order": [
-        "heading",
-        "accordion"
-      ],
-      "name": "Product care",
       "settings": {
         "content_direction": "column",
         "vertical_on_mobile": true,
@@ -1084,7 +917,6 @@
     "faq_wide_fits",
     "faq_delivery",
     "faq_returns",
-    "faq_care",
     "faq_orders"
   ]
 }
