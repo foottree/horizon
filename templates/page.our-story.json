@@ -1049,7 +1049,7 @@
                     "value": {
                       "type": "text",
                       "settings": {
-                        "text": "<p>80+</p>",
+                        "text": "<p>100+</p>",
                         "width": "100%",
                         "max_width": "none",
                         "alignment": "left",
@@ -1082,7 +1082,7 @@
                     "label": {
                       "type": "text",
                       "settings": {
-                        "text": "<p>corporate clients in healthcare, aviation, transport, F&amp;B and hospitality</p>",
+                        "text": "<p>corporate clients in healthcare, aviation, transport, F&B and hospitality</p>",
                         "width": "100%",
                         "max_width": "none",
                         "alignment": "left",
