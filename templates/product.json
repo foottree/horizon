@@ -433,7 +433,7 @@
                   "type": "_accordion-row-dynamic",
                   "settings": {
                     "heading": "SPECIFICATIONS",
-                    "content": "{{ closest.product.metafields.custom.specifications | metafield_tag }}",
+                    "content": "<p>{{ closest.product.metafields.custom.specifications | metafield_tag }}</p>",
                     "open_by_default": false,
                     "icon": "none",
                     "width": 20
@@ -444,7 +444,7 @@
                   "type": "_accordion-row-dynamic",
                   "settings": {
                     "heading": "CARE GUIDE",
-                    "content": "<p>Avoid direct sunlight and extreme moisture</p><p>Use a soft cloth to wipe away dirt and dust</p><p>Condition leather occasionally to maintain finish</p>",
+                    "content": "<ul><li>Avoid direct sunlight and extreme moisture</li><li>Use a soft cloth to wipe away dirt and dust</li><li>Condition leather occasionally to maintain finish</li></ul>",
                     "open_by_default": false,
                     "icon": "none",
                     "width": 20
@@ -455,7 +455,7 @@
                   "type": "_accordion-row-dynamic",
                   "settings": {
                     "heading": "SHIPPING & EXCHANGES",
-                    "content": "<p>Within Singapore: 2-4 working days<br/>14-day free size exchange at City Square Flagship store</p>",
+                    "content": "<ul><li>Within Singapore: 2-4 working days</li><li>14-day free size exchange at City Square Flagship store</li></ul>",
                     "open_by_default": false,
                     "icon": "none",
                     "width": 20
@@ -709,7 +709,7 @@
             "body_1": {
               "type": "text",
               "settings": {
-                "text": "<p>Cushions from the first hour to the twelfth. Lift it out if you wear your own orthotic.</p>",
+                "text": "",
                 "width": "100%",
                 "max_width": "none",
                 "alignment": "left",
@@ -952,7 +952,7 @@
             "body_2": {
               "type": "text",
               "settings": {
-                "text": "<p>Tested on wet tiles and ward floors, not just in a lab.</p>",
+                "text": "",
                 "width": "100%",
                 "max_width": "none",
                 "alignment": "left",
@@ -1162,7 +1162,7 @@
             "title_3": {
               "type": "text",
               "settings": {
-                "text": "<h3>Broad-front last</h3>",
+                "text": "<h3>Wide-fit friendly</h3>",
                 "width": "100%",
                 "max_width": "none",
                 "alignment": "left",
@@ -1195,7 +1195,7 @@
             "body_3": {
               "type": "text",
               "settings": {
-                "text": "<p>Room across the toes where bunions need it. No break-in period.</p>",
+                "text": "",
                 "width": "100%",
                 "max_width": "none",
                 "alignment": "left",
@@ -1405,7 +1405,7 @@
             "title_4": {
               "type": "text",
               "settings": {
-                "text": "<h3>Lightweight shoes</h3>",
+                "text": "<h3>Lightweight & cushioned</h3>",
                 "width": "100%",
                 "max_width": "none",
                 "alignment": "left",
@@ -1438,7 +1438,7 @@
             "body_4": {
               "type": "text",
               "settings": {
-                "text": "<p>Opens wide for swollen feet, and closes without bending down.</p>",
+                "text": "",
                 "width": "100%",
                 "max_width": "none",
                 "alignment": "left",
