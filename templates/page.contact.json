@@ -134,7 +134,7 @@
           "type": "text",
           "name": "t:names.text",
           "settings": {
-            "text": "<p><strong>Foot Tree City Square Mall</strong><br/>180 Kitchener Rd, #03-15 Singapore 208539<br/><strong>Contact:</strong> +65 8074 0350<br/><strong>Mon - Fri:</strong> 11am - 9pm</p>",
+            "text": "<p><strong>Foot Tree City Square Mall</strong><br/>180 Kitchener Rd, #03-15&nbsp;<br/>Singapore 208539<br/><strong>Contact:</strong> +65 8074 0350<br/><strong>Mon - Fri:</strong> 11am - 9pm</p>",
             "width": "fit-content",
             "max_width": "narrow",
             "alignment": "left",
