@@ -212,28 +212,6 @@
               },
               "blocks": {}
             },
-            "row_3": {
-              "type": "_accordion-row-dynamic",
-              "settings": {
-                "heading": "Do your shoes run true to size?",
-                "content": "<p>It varies a little from style to style. Where we have it, the 'How it fits' scale on the product page shows whether a style runs small, true to size or large.</p>",
-                "open_by_default": false,
-                "icon": "none",
-                "width": 20
-              },
-              "blocks": {}
-            },
-            "row_4": {
-              "type": "_accordion-row-dynamic",
-              "settings": {
-                "heading": "What if I am between two sizes?",
-                "content": "<p>We would generally suggest the larger size, particularly if you have a wide foot or like to wear thicker socks.</p>",
-                "open_by_default": false,
-                "icon": "none",
-                "width": 20
-              },
-              "blocks": {}
-            },
             "row_5": {
               "type": "_accordion-row-dynamic",
               "settings": {
@@ -249,8 +227,6 @@
           "block_order": [
             "row_1",
             "row_2",
-            "row_3",
-            "row_4",
             "row_5"
           ]
         }
@@ -389,36 +365,12 @@
                 "width": 20
               },
               "blocks": {}
-            },
-            "row_4": {
-              "type": "_accordion-row-dynamic",
-              "settings": {
-                "heading": "What other comfort features do your shoes have?",
-                "content": "<p>Along with the broad-front last, our shoes have removable memory-foam insoles for cushioning and slip-resistant outsoles for steadier footing. Some styles also have tie-free laces, which make them quick to slip on and off without bending down.</p>",
-                "open_by_default": false,
-                "icon": "none",
-                "width": 20
-              },
-              "blocks": {}
-            },
-            "row_5": {
-              "type": "_accordion-row-dynamic",
-              "settings": {
-                "heading": "Which styles do you make?",
-                "content": "<p>We make women's and men's comfort shoes, including Mary Janes, loafers, flats, sneakers, slip-ons, heels, derbies and boots. Browse our collections to see what is available now.</p>",
-                "open_by_default": false,
-                "icon": "none",
-                "width": 20
-              },
-              "blocks": {}
             }
           },
           "block_order": [
             "row_1",
             "row_2",
-            "row_3",
-            "row_4",
-            "row_5"
+            "row_3"
           ]
         }
       },
@@ -524,22 +476,11 @@
             "padding-inline-end": 0
           },
           "blocks": {
-            "row_1": {
-              "type": "_accordion-row-dynamic",
-              "settings": {
-                "heading": "Do you offer free delivery?",
-                "content": "<p>Yes, delivery within Singapore is free on orders over S$100. For smaller orders, a delivery fee of [S$X] applies.</p>",
-                "open_by_default": false,
-                "icon": "none",
-                "width": 20
-              },
-              "blocks": {}
-            },
             "row_2": {
               "type": "_accordion-row-dynamic",
               "settings": {
                 "heading": "How long will my order take to arrive?",
-                "content": "<p>We dispatch orders as quickly as we can. Local delivery usually takes [X working days] from dispatch.</p>",
+                "content": "<p>We dispatch orders as quickly as we can. Local delivery usually takes 2-4 working days,</p>",
                 "open_by_default": false,
                 "icon": "none",
                 "width": 20
@@ -561,7 +502,7 @@
               "type": "_accordion-row-dynamic",
               "settings": {
                 "heading": "Do you deliver outside Singapore?",
-                "content": "<p>Our free delivery offer is for local orders. If you are outside Singapore, please email <a href=\"mailto:hello@foottree.com\">hello@foottree.com</a> before you order and we will let you know what we can do.</p>",
+                "content": "<p>We currently only offer domestic deliveries within Singapore.</p>",
                 "open_by_default": false,
                 "icon": "none",
                 "width": 20
@@ -581,7 +522,6 @@
             }
           },
           "block_order": [
-            "row_1",
             "row_2",
             "row_3",
             "row_4",
