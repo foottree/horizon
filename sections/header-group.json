@@ -17,7 +17,7 @@
         "announcement_BxgCk9": {
           "type": "_announcement",
           "settings": {
-            "text": "Enjoy S$10 OFF with code <strong>WELCOME10. </strong>Click to claim <a href=\"https://foottree.com/discount/WELCOME10\" title=\"https://foottree.com/discount/WELCOME10\"><strong>here</strong></a>",
+            "text": "Enjoy S$10 OFF with code <strong>WELCOME10. </strong>Claim <a href=\"https://foottree.com/discount/WELCOME10\" title=\"https://foottree.com/discount/WELCOME10\"><strong>here</strong></a>",
             "link": "",
             "font": "var(--font-body--family)",
             "font_size": "1rem",
