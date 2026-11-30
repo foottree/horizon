@@ -17,7 +17,7 @@
         "announcement_BxgCk9": {
           "type": "_announcement",
           "settings": {
-            "text": "Enjoy S$10 off with code <strong>WELCOME10</strong>",
+            "text": "Our website got a new look. Enjoy extra S$10 off with code <strong>WELCOME10</strong>",
             "link": "",
             "font": "var(--font-body--family)",
             "font_size": "1rem",
