@@ -617,7 +617,7 @@
         "side_image": "shopify://shop_images/bestsellers-women-lifestyle.jpg",
         "side_image_position": "left",
         "side_image_ratio_mobile": "1 / 1",
-        "side_image_focus_y": 50,
+        "side_image_focus_y": 35,
         "tab_1_label": "Women",
         "tab_1_collection": "bestsellers-women",
         "tab_1_max_products": 4,
