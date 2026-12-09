@@ -99,6 +99,13 @@
     "variant_button_radius": 8,
     "variant_button_width": "default-width-buttons",
     "content_for_index": [],
+    "blocks": {
+      "6041793823794537246": {
+        "type": "shopify://apps/poket-loyalty-rewards/blocks/poket-embed/01a2320e-e79c-7da4-a1f2-3a159b555fcf",
+        "disabled": false,
+        "settings": {}
+      }
+    },
     "color_palette": {
       "background": "#ffffff",
       "foreground": "#262622",
