@@ -439,6 +439,7 @@
         },
         "slide_XNh3Tw": {
           "type": "_slide",
+          "disabled": true,
           "settings": {
             "media_type_1": "image",
             "image_1": "shopify://shop_images/Website_-_CNY_Teaser_Desktop-09.webp",
