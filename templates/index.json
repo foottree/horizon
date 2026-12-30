@@ -78,7 +78,7 @@
               "type": "text",
               "name": "t:names.heading",
               "settings": {
-                "text": "<h1>Our Lunar New Year Collection</h1>",
+                "text": "<h1>Lunar New Year Collection</h1>",
                 "width": "100%",
                 "max_width": "none",
                 "alignment": "left",
@@ -436,13 +436,80 @@
             "padding-inline-end": 100
           },
           "blocks": {}
+        },
+        "slide_XNh3Tw": {
+          "type": "_slide",
+          "settings": {
+            "media_type_1": "image",
+            "image_1": "shopify://shop_images/Website_-_CNY_Teaser_Desktop-09.webp",
+            "image_1_mobile": "shopify://shop_images/Website_-_CNY_Teaser_Mobile-10.webp",
+            "link": "shopify://collections/all",
+            "open_in_new_tab": false,
+            "content_direction": "column",
+            "vertical_on_mobile": true,
+            "horizontal_alignment": "flex-start",
+            "vertical_alignment": "center",
+            "align_baseline": false,
+            "horizontal_alignment_flex_direction_column": "flex-start",
+            "vertical_alignment_flex_direction_column": "flex-end",
+            "gap": 20,
+            "background_color": "",
+            "toggle_overlay": false,
+            "overlay_color": "#00000026",
+            "overlay_style": "solid",
+            "gradient_direction": "to top",
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 100,
+            "padding-inline-end": 100
+          },
+          "blocks": {
+            "text_nkd4RW": {
+              "type": "text",
+              "name": "t:names.text",
+              "settings": {
+                "text": "<p>T&Cs apply</p>",
+                "width": "fit-content",
+                "max_width": "normal",
+                "alignment": "left",
+                "type_preset": "rte",
+                "font": "var(--font-body--family)",
+                "font_size": "1rem",
+                "enable_mobile_size": true,
+                "mobile_font_size": "0.625rem",
+                "line_height": "normal",
+                "letter_spacing": "normal",
+                "case": "none",
+                "wrap": "pretty",
+                "text_color": "{{ settings.color_palette.background }}",
+                "background": false,
+                "background_color": "#00000026",
+                "corner_radius": 0,
+                "padding-block-start": 0,
+                "padding-block-end": 0,
+                "padding-inline-start": 0,
+                "padding-inline-end": 0,
+                "custom_mobile_padding": false,
+                "mobile-padding-block-start": 0,
+                "mobile-padding-block-end": 0,
+                "mobile-padding-inline-start": 0,
+                "mobile-padding-inline-end": 0,
+                "custom_class": ""
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": [
+            "text_nkd4RW"
+          ]
         }
       },
       "block_order": [
         "slide_1",
         "slide_x79win",
         "slide_2",
-        "slide_promo_november"
+        "slide_promo_november",
+        "slide_XNh3Tw"
       ],
       "name": "t:names.slideshow",
       "settings": {
