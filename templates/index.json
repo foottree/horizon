@@ -108,6 +108,40 @@
               },
               "blocks": {}
             },
+            "text_MaxUCn": {
+              "type": "text",
+              "name": "t:names.text",
+              "settings": {
+                "text": "<p>First collection available at City Square outlet on 02/01, online 03/01</p>",
+                "width": "fit-content",
+                "max_width": "normal",
+                "alignment": "left",
+                "type_preset": "paragraph",
+                "font": "var(--font-body--family)",
+                "font_size": "1rem",
+                "enable_mobile_size": true,
+                "mobile_font_size": "0.75rem",
+                "line_height": "normal",
+                "letter_spacing": "normal",
+                "case": "none",
+                "wrap": "pretty",
+                "text_color": "{{ settings.color_palette.background }}",
+                "background": false,
+                "background_color": "#00000026",
+                "corner_radius": 0,
+                "padding-block-start": 0,
+                "padding-block-end": 0,
+                "padding-inline-start": 0,
+                "padding-inline-end": 0,
+                "custom_mobile_padding": false,
+                "mobile-padding-block-start": 0,
+                "mobile-padding-block-end": 0,
+                "mobile-padding-inline-start": 0,
+                "mobile-padding-inline-end": 0,
+                "custom_class": ""
+              },
+              "blocks": {}
+            },
             "text_body": {
               "type": "text",
               "name": "t:names.text",
@@ -146,6 +180,7 @@
           "block_order": [
             "text_eyebrow",
             "text_heading",
+            "text_MaxUCn",
             "text_body"
           ]
         },
@@ -278,47 +313,12 @@
                 "custom_class": ""
               },
               "blocks": {}
-            },
-            "text_eCJEfk": {
-              "type": "text",
-              "name": "t:names.text",
-              "settings": {
-                "text": "",
-                "width": "100%",
-                "max_width": "none",
-                "alignment": "left",
-                "type_preset": "paragraph",
-                "font": "var(--font-body--family)",
-                "font_size": "1.25rem",
-                "enable_mobile_size": true,
-                "mobile_font_size": "1rem",
-                "line_height": "normal",
-                "letter_spacing": "normal",
-                "case": "none",
-                "wrap": "",
-                "text_color": "",
-                "background": false,
-                "background_color": "#00000026",
-                "corner_radius": 0,
-                "padding-block-start": 0,
-                "padding-block-end": 0,
-                "padding-inline-start": 0,
-                "padding-inline-end": 0,
-                "custom_mobile_padding": false,
-                "mobile-padding-block-start": 0,
-                "mobile-padding-block-end": 0,
-                "mobile-padding-inline-start": 0,
-                "mobile-padding-inline-end": 0,
-                "custom_class": ""
-              },
-              "blocks": {}
             }
           },
           "block_order": [
             "text_c4ia8y",
             "text_JtFYn9",
-            "text_GgN7K3",
-            "text_eCJEfk"
+            "text_GgN7K3"
           ]
         },
         "slide_promo_november": {
